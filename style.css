@@ -1,0 +1,715 @@
+/* ==============================
+   GOOGLE FONT
+============================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5fbff;
+    color:#333;
+    overflow-x:hidden;
+}
+
+/* ==============================
+   NAVBAR
+============================== */
+
+.navbar{
+    background:linear-gradient(90deg,#0077b6,#0096c7);
+    transition:.4s;
+}
+
+.navbar-brand{
+    font-size:1.6rem;
+    font-weight:bold;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:18px;
+    font-weight:500;
+}
+
+.nav-link:hover{
+    color:#ffd60a !important;
+}
+
+/* ==============================
+   HERO SECTION
+============================== */
+
+.hero{
+
+    background:
+    linear-gradient(rgba(0,70,120,.65),
+    rgba(0,70,120,.65)),
+    url("https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=1600");
+
+    background-size:cover;
+    background-position:center;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+}
+
+.hero h1{
+
+    font-size:4rem;
+
+    font-weight:700;
+
+    animation:slideDown 1s;
+
+}
+
+.hero p{
+
+    font-size:1.2rem;
+
+    margin:20px 0;
+
+}
+
+.hero .btn{
+
+    margin:10px;
+
+    padding:12px 30px;
+
+    border-radius:40px;
+
+}
+
+/* ==============================
+ABOUT
+============================== */
+
+section{
+
+    padding:80px 0;
+
+}
+
+h2{
+
+    color:#0077b6;
+
+    font-weight:700;
+
+    margin-bottom:25px;
+
+}
+
+img{
+
+    border-radius:15px;
+
+}
+
+/* ==============================
+STATS
+============================== */
+
+.stats{
+
+    background:#0077b6;
+
+    color:white;
+
+}
+
+.stats h2{
+
+    color:white;
+
+    font-size:40px;
+
+}
+
+.stats p{
+
+    font-size:18px;
+
+}
+
+/* ==============================
+CARDS
+============================== */
+
+.card{
+
+    border:none;
+
+    border-radius:20px;
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.2);
+
+}
+
+.card-body{
+
+    padding:35px;
+
+}
+
+.card i{
+
+    margin-bottom:20px;
+
+}
+
+/* ==============================
+TABLE
+============================== */
+
+.table{
+
+    background:white;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+}
+
+.table th{
+
+    background:#0077b6;
+
+    color:white;
+
+    text-align:center;
+
+}
+
+.table td{
+
+    text-align:center;
+
+}
+
+/* ==============================
+CONTACT
+============================== */
+
+form{
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+.form-control{
+
+    border-radius:12px;
+
+    padding:12px;
+
+    margin-bottom:20px;
+
+}
+
+.btn-primary{
+
+    border-radius:30px;
+
+    padding:10px 30px;
+
+}
+
+/* ==============================
+FOOTER
+============================== */
+
+footer{
+
+    background:#023e8a;
+
+    color:white;
+
+    padding:30px;
+
+    text-align:center;
+
+}
+
+/* ==============================
+BUTTONS
+============================== */
+
+.btn-success{
+
+    background:#00b894;
+
+    border:none;
+
+}
+
+.btn-success:hover{
+
+    background:#00997d;
+
+}
+
+.btn-light:hover{
+
+    background:#e8f7ff;
+
+}
+
+/* ==============================
+ANIMATIONS
+============================== */
+
+@keyframes slideDown{
+
+from{
+
+opacity:0;
+
+transform:translateY(-40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.card{
+
+animation:fadeUp .8s ease;
+
+}
+
+/* ==============================
+SCROLLBAR
+============================== */
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#0096c7;
+
+border-radius:20px;
+
+}
+
+/* ==============================
+RESPONSIVE
+============================== */
+
+@media(max-width:992px){
+
+.hero h1{
+
+font-size:3rem;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+
+padding:20px;
+
+}
+
+.hero h1{
+
+font-size:2.4rem;
+
+}
+
+.hero p{
+
+font-size:1rem;
+
+}
+
+.navbar-brand{
+
+font-size:1.3rem;
+
+}
+
+.card{
+
+margin-bottom:20px;
+
+}
+
+.stats h2{
+
+font-size:28px;
+
+}
+
+}
+/* ==============================
+   DASHBOARD SECTION
+============================== */
+
+#dashboard{
+    background:#f5fbff;
+}
+
+
+#dashboard .card{
+
+    height:220px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+#dashboard .card i{
+
+    font-size:45px;
+
+}
+
+
+#dashboard h3{
+
+    font-size:35px;
+
+    color:#0077b6;
+
+    font-weight:700;
+
+}
+
+
+/* ==============================
+   FISH GROWTH MONITORING
+============================== */
+
+
+section:nth-of-type(5) .card{
+
+    border-top:5px solid #0077b6;
+
+}
+
+
+section:nth-of-type(5) h4{
+
+    color:#005f73;
+
+    font-size:24px;
+
+}
+
+
+.badge{
+
+    padding:10px 20px;
+
+    border-radius:20px;
+
+    font-size:14px;
+
+}
+
+
+
+/* ==============================
+   FEEDING SCHEDULE
+============================== */
+
+
+.table{
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+
+}
+
+
+.table tbody tr{
+
+    transition:.3s;
+
+}
+
+
+.table tbody tr:hover{
+
+    background:#caf0f8;
+
+    transform:scale(1.01);
+
+}
+
+
+
+/* ==============================
+   WATER QUALITY
+============================== */
+
+
+section .card h3{
+
+    color:#0077b6;
+
+    font-weight:700;
+
+}
+
+
+section .card p{
+
+    font-weight:500;
+
+}
+
+
+
+/* ==============================
+   DISEASE MANAGEMENT
+============================== */
+
+
+.bg-light .card{
+
+    background:white;
+
+}
+
+
+.bg-light .card h4{
+
+    color:#d00000;
+
+}
+
+
+.bg-light .card p{
+
+    font-size:15px;
+
+    line-height:1.6;
+
+}
+
+
+
+/* ==============================
+   HOVER EFFECTS
+============================== */
+
+
+#dashboard .card:hover,
+section .card:hover{
+
+    transform:translateY(-12px);
+
+}
+
+
+
+/* ==============================
+   MARKET SECTION (COMING NEXT)
+============================== */
+
+
+.market-card{
+
+    border-radius:20px;
+
+    padding:30px;
+
+    background:white;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+
+.market-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+/* ==============================
+   GALLERY SECTION
+============================== */
+
+
+.gallery img{
+
+    height:250px;
+
+    width:100%;
+
+    object-fit:cover;
+
+    transition:.4s;
+
+}
+
+
+.gallery img:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+/* ==============================
+   TESTIMONIALS
+============================== */
+
+
+.testimonial-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+}
+
+
+.testimonial-card i{
+
+    color:#ffd60a;
+
+}
+
+
+
+/* ==============================
+   CONTACT SECTION
+============================== */
+
+
+#contact{
+
+    background:#f5fbff;
+
+}
+
+
+#contact .form-control{
+
+    border:1px solid #ddd;
+
+}
+
+
+#contact .form-control:focus{
+
+    border-color:#0096c7;
+
+    box-shadow:0 0 10px rgba(0,150,199,.3);
+
+}
+
+
+
+/* ==============================
+   MOBILE FIXES
+============================== */
+
+
+@media(max-width:768px){
+
+
+#dashboard .card{
+
+    height:auto;
+
+    padding:20px;
+
+}
+
+
+.table{
+
+    font-size:14px;
+
+}
+
+
+section{
+
+    padding:50px 0;
+
+}
+
+
+}
